@@ -2,12 +2,11 @@ CURRENT MOD VERSION: 0.5.0 BETA
 
 Added Polish names for the Caucasus, Austria (Reworked), Yugoslavia, Romania, Bulgaria, Greece, Canada and Western US 
 
-Added English/American names for Czechoslovakia, Hungary, Romania, Yugoslavia, Albania WIP Greece, Poland, Denmark, Norway, Sweden, Finland, Arabia, 
-Africa, Indochina, and Pacific Islands WIP
+Added English/American names for Czechoslovakia, Hungary, Romania, Yugoslavia, Albania WIP Greece, Poland, Denmark, Norway, Sweden, Finland, Arabia, Africa, Indochina, and Pacific Islands WIP
 
-Added German names for Arabia, Altantic+Indian Ocean islands, Midwest USA, India, Mexico and Carribean Islands WIP
+Added German names for Arabia, Altantic+Indian Ocean islands WIP, Midwest USA, India, Mexico and Carribean Islands WIP
 
-Added Japanese names for Midwest USA, Colombia, Peru, Chile, Russia, Ukraine, Belarus, the Baltics and USSR territories acquired after WW2 WIP
+Added Japanese names for Midwest USA, Colombia, Peru, Chile, Russia, Ukraine, Belarus, the Baltics and USSR territories acquired after WW2
 
 Added Turkish names for the European Russia (Northern part mostly incomplete due to lack of sources, in need of Turkish-speaking volunteers), Caucasus, the Steppe, Tatarstan and Siberia 
 
@@ -23,13 +22,17 @@ Added Dutch names for the former colonies in the US and parts of Northern France
 
 Added Spanish names for Italy and Algeria 
 
-Added Portuguese names for Morocco, Algeria
+Added Portuguese names for Morocco and Algeria
 
 Added Russian names for Luxembourg, France, Switzerland, Italy and Greece
 
 Added Indian names for Sri Lanka and the Maldives
 
-Added Lithuanian names for Poland and Belarus
+Added Lithuanian names for Poland, Belarus, WIP Latvia and Estonia
+
+Added Latvian names for Lithuania and Estonia WIP
+
+Added Estonian names for Latvia and Lithuania WIP
 
 Added Swedish names for the Pskov (Russia) and Denmark
 
@@ -46,9 +49,14 @@ Assigned Spanish Civil War Nations to use Spanish Tag
 
 Changed Romanian's Fiume to Rau based on donald.grape's feedback
 
+Changed Kazakhstan's Nur-Sultan to Astana
+
 Fixed Kazakhstan's Guryev not changing to Atyrau when independent
 
 Fixed Polish's Munich not changing to Monachium (thanks to donald.grape for pointing out the error)
+
 Changed Spanish's Havana to La Habana
 
-Removed Ideology-Dependent names entirely from the mod as they are too buggy and can cause conflicts with other nations (I know a lot of people wanted it but it just doesnt wanna work properly, sorry i wanted it too :/)
+Chaned American's Indianapolis state name to Indiana
+
+Due to the previous method of Ideology-dependent names being buggy, decisions are now used for ideology dependent name changes until a better way is found

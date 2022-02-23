@@ -4,9 +4,9 @@ Added Polish names for the Caucasus, Austria (Reworked), Yugoslavia, Romania, Bu
 
 Added English/American names for Czechoslovakia, Hungary, Romania, Yugoslavia, Albania WIP Greece, Poland, Denmark, Norway, Sweden, Finland, Arabia, Africa, Indochina, and Pacific Islands WIP
 
-Added German names for Arabia, Altantic+Indian Ocean islands WIP, Midwest USA, India, Mexico and Carribean Islands WIP
+Added German names for Italy, Arabia, Altantic+Indian Ocean islands, Continental USA, WIP India, Mexico and Carribean Islands WIP
 
-Added Japanese names for Midwest USA, Colombia, Peru, Chile, Russia, Ukraine, Belarus, the Baltics and USSR territories acquired after WW2
+Added Japanese names for Midwest USA, Colombia, Peru, Chile, Russia, Ukraine, Belarus, Poland, the Baltics and USSR territories acquired after WW2
 
 Added Turkish names for the European Russia (Northern part mostly incomplete due to lack of sources, in need of Turkish-speaking volunteers), Caucasus, the Steppe, Tatarstan and Siberia 
 
@@ -14,7 +14,7 @@ Added American names for Central America and the Carribean (fantasy names by don
 
 Added Danish names for nearby states in Germany, Sweden, Norway, and Estonia
 
-Added Italian names for Austria and Hungary 
+Added Italian names for Austria, Hungary and South Africa 
 
 Added French names for the 13 Colonies and French Louisiana WIP
 
@@ -28,17 +28,17 @@ Added Russian names for Luxembourg, France, Switzerland, Italy and Greece
 
 Added Indian names for Sri Lanka and the Maldives
 
-Added Lithuanian names for Poland, Belarus, WIP Latvia and Estonia
+Added Lithuanian names for Poland, Belarus and Estonia
 
-Added Latvian names for Lithuania and Estonia WIP
-
-Added Estonian names for Latvia and Lithuania WIP
+Added Latvian names for Lithuania and Estonia 
 
 Added Swedish names for the Pskov (Russia) and Denmark
 
 Added Vietnamese names for Laos and Cambodia
 
 Added Albanian names for Montenegro and North Macedonia
+
+Added Bulgarian names for Albania and Greece WIP
 
 Reworked Belarusian names
 

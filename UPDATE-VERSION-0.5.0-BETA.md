@@ -1,0 +1,28 @@
+Update 1:
+
+Finished Japanese names
+
+Finished Portuguese names
+
+Added decisions for Ideology-dependent names (EXPERIMENTAL WIP)
+
+Fixed Italy names for Hungary not working
+
+Fixed Hindi name for Maldives not working
+
+
+UPDATE 2:
+
+Added Japanese names for Poland
+
+Added German names for Italy, Arabia, Altantic+Indian Ocean islands, Continental USA
+
+Added Italian names for South Africa
+
+Added Lithuanian names for Estonia
+
+Added Latvian names for Lithuania and Estonia
+
+Added Polish name for Leningrad
+
+Fixed Tsaritsyn typo

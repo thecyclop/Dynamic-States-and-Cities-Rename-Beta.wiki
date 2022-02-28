@@ -26,3 +26,20 @@ Added Latvian names for Lithuania and Estonia
 Added Polish name for Leningrad
 
 Fixed Tsaritsyn typo
+
+
+Update 3:
+
+Completed German names
+
+Completed Bulgarian names
+
+Completed English names
+
+Completed French names
+
+Completed Latin names
+
+Reichskommissariat will now use German Tag (Will take effects after a month or a trigger)
+
+Fixed USA's Charleston being Karlstadt 

@@ -43,3 +43,11 @@ Completed Latin names
 Reichskommissariat will now use German Tag (Will take effects after a month or a trigger)
 
 Fixed USA's Charleston being Karlstadt 
+
+Update 4:
+
+Added Bulgarian name for Albania
+
+Completed Czech names (Added Czech names for Austria (Reworked), Germany, Poland, Romania and Yugoslavia)
+
+Added Japanese names for Xibei San Ma and Sinkiang (Reworked), Afghanistan and South America
